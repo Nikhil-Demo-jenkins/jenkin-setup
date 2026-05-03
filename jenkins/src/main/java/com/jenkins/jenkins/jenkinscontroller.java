@@ -11,7 +11,7 @@ public class jenkinscontroller {
     @GetMapping("/data")
     public  String get()
     {
-        return "Jenkins setup is done";
+        return "Jenkins setup is done this is jenkins now we canntn stop this";
     }
 
 }
